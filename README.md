@@ -20,7 +20,6 @@ Count-of-Sales-by-city-and-Region/
 ├── README.md
 └── Count of Sales by City and Region.pbix
     ├── Version                         # Power BI format version (1.25)
-    ├── [Content_Types].xml             # MIME type definitions
     ├── Settings                        # Query and analysis settings
     ├── Metadata                        # Project metadata (version, creation info)
     ├── DiagramLayout                   # Data-model diagram layout
@@ -33,5 +32,3 @@ Count-of-Sales-by-city-and-Region/
                 └── BaseThemes/
                     └── CY22SU03.json   # Color and styling theme
 ```
-
-> **Note:** The `.pbix` file is a binary ZIP archive. The tree above shows its internal structure for reference.
